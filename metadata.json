@@ -1,0 +1,6 @@
+{
+  "name": "Prathamesh Kale Portfolio",
+  "description": "Editorial magazine-style personal portfolio for a finance student.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
